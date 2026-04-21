@@ -1,0 +1,110 @@
+:root {
+    --fondo: #0a0a0c;
+    --tarjeta: #1a1a1d;
+    --texto: #f0f0f0;
+    --primario: #ffcb05;
+    --secundario: #2a75bb;
+    --acento: #ff3e3e;
+    --fuente: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: var(--fuente);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(42, 117, 187, 0.2) 0%, transparent 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: -1px;
+    background: linear-gradient(45deg, var(--primario), var(--secundario));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    width: 90%;
+    max-width: 1200px;
+    padding: 3rem 0;
+}
+
+.tarjeta {
+    background: var(--tarjeta);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-color: var(--secundario);
+}
+
+.tarjeta img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.3));
+}
+
+.nombre {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    text-transform: capitalize;
+}
+
+.stats {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+}
+
+.stat-label {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.stat-valor {
+    font-weight: 600;
+    color: var(--primario);
+}
+
+.cargador {
+    font-size: 1.2rem;
+    color: var(--secundario);
+    padding: 4rem;
+}
